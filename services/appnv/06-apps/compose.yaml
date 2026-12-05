@@ -75,7 +75,7 @@ services:
       - PORT=8000
     restart: unless-stopped
   actual-budget:
-    image: actualbudget/actual-server:26.9.0@sha256:552beab3dec8c93d46b8b9245612d63c3f123b8a45063a474f53e229b17621d3
+    image: actualbudget/actual-server:26.12.0@sha256:8d54b6672b0f006b24280899baa16feb84f68b4e79b14040aaaed4227ebe3316
     container_name: actual-budget
     restart: unless-stopped
     ports:
