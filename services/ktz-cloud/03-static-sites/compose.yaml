@@ -20,15 +20,6 @@ services:
       - traefik.http.routers.glowbug.tls.certresolver=cloudflare
       - traefik.http.services.glowbug.loadbalancer.server.port=8080
     restart: unless-stopped
-  pms-wiki:
-    image: ghcr.io/ironicbadger/pms-wiki:latest
-    container_name: pms-wiki
-    labels:
-    - traefik.enable=true
-    - traefik.http.routers.pmswiki.rule=Host(`perfectmediaserver.com`)
-    - traefik.http.routers.pmswiki.entrypoints=websecure
-    - traefik.http.routers.pmswiki.tls.certresolver=cloudflare
-    restart: unless-stopped
   ktz-linkme:
     image: ghcr.io/ironicbadger/linkme:latest
     container_name: ktz-linkme
