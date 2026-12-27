@@ -101,7 +101,6 @@ lychee_mysql_password: ENC[AES256_GCM,data:L8SB/88GwzFnqmcvjopII5wpnBawR3e6tE4s7
 lychee_mysql_database: ENC[AES256_GCM,data:bQt0yQKU,iv:xBPVQlt8Mjo9kZrXjAXlYHy6lK42/RZmdxpaV3BU+9A=,tag:YAYiBOyBSv+ABr/FQhN2IA==,type:str]
 lychee_mysql_user: ENC[AES256_GCM,data:pILBNz5z,iv:mROl8nuvacgLjV+UMy+NeV7HXjeKwvtw7QoFSar9IlI=,tag:z/vL0ujZRCGZaUo/Xod6AA==,type:str]
 #ENC[AES256_GCM,data:qUuCOqeBbKqu,iv:DObT6QhmtjyduW6PTKHBiMwg4dLz6iBxu8Oub69LqVc=,tag:QvLWpq5zDyjpwtyheYPSIg==,type:comment]
-searxng_base_url: ENC[AES256_GCM,data:y84rM6RYihHKIlipVNvqy88=,iv:BRyHvWbOzQgtLFnt7XNWliz+JmW1/I+TzLdm/W094tQ=,tag:YITR4/efzqgKFQpcRsb3Xw==,type:str]
 sonarr_api_key: ENC[AES256_GCM,data:hzEgHYTYKLK5zDTnKCZYvJGF3YqIoh6Ar3V1JLjlptQ=,iv:ovW8ebepX1CgskPhrjiBdyghPvG+gQP3t+nHEGIYKBc=,tag:pW9qJc4PkhipvNJI18ipUg==,type:str]
 radarr_api_key: ENC[AES256_GCM,data:8oXSZ8DHL75XDs5FtxyINi8eQBL8O/SUysbJTYq7pis=,iv:Nlsiv5JsOgf/qetopG6/DsHpVxAu/1r1wtTO6c5FQl0=,tag:2MlsCT7yfgxdL8tsUGEA1A==,type:str]
 vault_grafana_admin_password: ENC[AES256_GCM,data:fk/3vYAoAfy7+eDc8BGGzJc/EjCQ3HKD8r9gI9SSLP4gk4oQbjZ3I3KH07PSdoiX0/lLt3DoQ5Oyq1Rq0ucK5g==,iv:g0Y+Mj17oQF8ASUuv0IbbMRuJYJTje8C/RARPBFMT6Y=,tag:w6M9beTEDJ/4RmRR3kqGXQ==,type:str]
@@ -143,7 +142,7 @@ sops:
             swQ97Ay/l+GPP2GKBWF5sRU/g338/FsfUSYl2DtDplCBjqKvIC/+Fg==
             -----END AGE ENCRYPTED FILE-----
           recipient: age1helw9qcwl8lfy8xwm5cecnn2ljxlafhlplg3dehpk7ma4l94695qmqm9zg
-    lastmodified: "2026-11-15T14:55:32Z"
-    mac: ENC[AES256_GCM,data:rZ4KDJu+4tBJlMbdUvR+VMLPFr0gpmCGizbCjQMuhriXbAFhC79WTV4hv/LeH9jXqdMb2SftCenbqjfMXhG+vFq+EVqgvNZaftcSVUKi68izsuPqyPqYPgeBLXsEgYlLxCJA21+d5pDkToSG8X+1gqZ/wse/IxyLXkSW/nOv9Ak=,iv:D6S7ohAQZHxeV0cGelZk+uRxXHgdFBMyVzj9lsnZU44=,tag:sUoSZYWyKeyMRQYBKOyelA==,type:str]
+    lastmodified: "2026-12-27T21:24:08Z"
+    mac: ENC[AES256_GCM,data:7uDUUiPc3LwIDNHPdOjdwNJ0cBIXfrHra7uFCZTc+0sricWnXizI1X6DlCgXXRBAo2J9b88C0Ld/hRbb0VgV93/XeXMiV2mbLEwuOBhYoovcZ9giM/Gpmqq409iXYSGHiQAAs81p+4tWWg2ksZrxl4PuOELnonRRd/Vxp5QMTyk=,iv:CUXdDfOid8pUeJTluVRuAMwEDapsHGdsWbUs37BcLqk=,tag:KvTJIPClRktl41QC96oKOA==,type:str]
     unencrypted_suffix: _unencrypted
     version: 3.12.2
